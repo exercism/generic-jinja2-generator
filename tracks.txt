@@ -1,0 +1,11 @@
+awk
+bash
+gdscript
+jq
+objective-c
+pyret
+racket
+scala
+scheme
+sqlite
+vimscript
